@@ -51,7 +51,7 @@
     <!-- 5. Performance Preconnects & Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600&display=swap" rel="stylesheet" />
 
     <!-- 6. Preload Critical Audio & Assets -->
     <link rel="preload" href="/sounds/c4.ogg" as="fetch" type="audio/ogg" crossorigin />
@@ -186,15 +186,15 @@
             "availability": "https://schema.org/InStock"
           },
           "featureList": [
-            "88 studio acoustic grand piano recordings",
-            "7 full octaves with 84 playable keys",
-            "Zero-latency polyphonic Web Audio API engine",
-            "Interactive 88-key miniature piano seekbar navigator",
+            "Individual acoustic grand piano Ogg Vorbis samples",
+            "7 full octaves with 84 playable keys (A1 to G#7)",
+            "Low-latency polyphonic Web Audio API engine",
+            "Interactive miniature piano seekbar navigator",
             "QWERTY desktop computer keyboard controls",
-            "Multi-touch glissando and chord capability",
-            "Client-side execution with zero tracking"
+            "Multi-touch glissando and chord support",
+            "Client-side audio processing with no account required"
           ],
-          "description": "Play piano online in your browser with real grand piano audio samples, 7 octaves, keyboard shortcuts, multi-touch glissando, and an interactive mini-map seekbar."
+          "description": "Play piano online in your browser with real grand piano audio samples, 7 octaves (84 playable keys), keyboard shortcuts, multi-touch glissando, and a mini-map seekbar."
         },
         {
           "@type": "HowTo",
@@ -387,11 +387,11 @@
         <section class="hero-section" id="hero" aria-label="Introduction">
           <div class="hero-container">
             <h1 class="hero-h1">Play 88-Key Piano Online for Free</h1>
-            <p class="hero-desc">Play authentic acoustic grand piano notes with 7 octaves, instant polyphony, and computer keyboard controls directly in your web browser with zero lag or installation.</p>
+            <p class="hero-desc">An acoustic grand piano in your browser with 7 octaves, polyphonic chord support, and computer keyboard controls. Open the page and start playing with no downloads or sign-up.</p>
             <div class="hero-cta-group">
               <a href="#play" class="hero-primary-btn" id="heroStartPlayBtn">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-                <span>Start Playing Now</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                <span>Start Playing</span>
               </a>
               <a href="#how-to-play" class="hero-secondary-btn">
                 <span>Controls Guide</span>
@@ -403,7 +403,10 @@
         <!-- 2. Interactive Piano Application Container -->
         <section class="piano-app-section" id="play" aria-label="Interactive Virtual Piano Keyboard">
           <div class="portrait-hint">
-            <span>💡 Tip: Rotate your device to landscape for the full piano experience.</span>
+            <span class="portrait-hint-inner">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+              <span>Rotate your device to landscape for a wider piano view</span>
+            </span>
           </div>
 
           <div class="piano-card-wrapper" id="pianoCardWrapper">
@@ -448,7 +451,7 @@
 
               <!-- Octave Quick Navigation Bar -->
               <div class="octave-selector-bar" role="toolbar" aria-label="Octave quick selection">
-                <span class="octaves-label">OCTAVES:</span>
+                <span class="octaves-label">Octaves</span>
                 <button class="octave-pill" data-octave="1">Octave 1</button>
                 <button class="octave-pill" data-octave="2">Octave 2</button>
                 <button class="octave-pill" data-octave="3">Octave 3</button>
@@ -486,15 +489,17 @@
 
           <!-- E-E-A-T Trust Badge -->
           <div class="eeat-badge">
-            <span class="eeat-icon">✓</span>
-            <span>Developed by <strong>Evostackr Audio Labs</strong> • 88 Studio-Sampled Acoustic Notes • Zero-Latency Web Audio API • 100% Free & Private</span>
+            <span class="eeat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </span>
+            <span>Built by <strong>Evostackr</strong> • 84 Playable Keys (7 Octaves) • 44.1 kHz Ogg Vorbis Samples • Free in Browser</span>
           </div>
 
           <!-- Primary Section Content -->
           <section class="content-block intro-block">
-            <h2 class="page-h1">Authentic Acoustic Grand Piano in Your Browser</h2>
+            <h2 class="page-h1">Acoustic Grand Piano in Your Browser</h2>
             <p class="lead-text">
-              <strong>My Piano</strong> is a high-performance interactive virtual piano developed by <strong>Evostackr</strong> that allows musicians, students, and hobbyists to play piano online directly in their web browser. Featuring <strong>88 authentic acoustic grand piano note recordings</strong> spanning <strong>7 full octaves</strong>, it supports instantaneous polyphonic chord playing using your computer keyboard, mouse, or multi-touch mobile screen with zero lag, plugins, or software downloads.
+              <strong>My Piano</strong> is a browser-based virtual piano built by <strong>Evostackr</strong> for students, teachers, and anyone who needs a quick keyboard without installing a DAW or native app. It maps <strong>84 playable keys across 7 full octaves</strong> (A1 to G#7) to individual acoustic grand piano recordings, so chords and melodies play cleanly through your computer keyboard, mouse, or touchscreen.
             </p>
           </section>
 
@@ -502,32 +507,40 @@
           <section class="content-block" id="how-to-play">
             <h2 class="section-h2">How to Play the Online Piano</h2>
             <p class="section-desc">
-              Playing My Piano is designed to be as natural and expressive as sitting down at a real acoustic instrument. You can choose between touch, mouse, and desktop computer keyboard input methods.
+              Play directly with a mouse, touchscreen, or standard QWERTY keyboard. Audio starts as soon as you strike your first key.
             </p>
 
             <div class="cards-grid">
               <div class="info-card">
-                <div class="card-icon">🖱️</div>
-                <h3 class="card-title">Mouse & Touch Glissando</h3>
-                <p>Click any white or black key to strike that note. Press and drag your mouse or finger across adjacent keys to perform fluid, continuous glissando sweeps. On touchscreen tablets and phones, multi-touch allows you to play full chords naturally.</p>
+                <div class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 3 7.07 16.97 2.51-7.39 7.39-2.51L3 3z"/><path d="m13 13 6 6"/></svg>
+                </div>
+                <h3 class="card-title">Mouse and Touch Glissando</h3>
+                <p>Click or tap any white or black key to play a note. Drag across neighboring keys for a smooth glissando, or use multi-touch on phones and tablets to hold full chords.</p>
               </div>
 
               <div class="info-card">
-                <div class="card-icon">⌨️</div>
+                <div class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="M6 8h.001"/><path d="M10 8h.001"/><path d="M14 8h.001"/><path d="M18 8h.001"/><path d="M8 12h.001"/><path d="M12 12h.001"/><path d="M16 12h.001"/><path d="M7 16h10"/></svg>
+                </div>
                 <h3 class="card-title">Computer Keyboard Play</h3>
-                <p>Use your QWERTY keyboard as a virtual keyboard synthesizer. The home row (<span class="kbd-inline">A</span> through <span class="kbd-inline">J</span>) triggers natural white keys, while the upper row (<span class="kbd-inline">W</span>, <span class="kbd-inline">E</span>, <span class="kbd-inline">T</span>, <span class="kbd-inline">Y</span>, <span class="kbd-inline">U</span>) strikes black sharp keys.</p>
+                <p>Your QWERTY home row (<span class="kbd-inline">A</span> through <span class="kbd-inline">J</span>) plays natural white notes, while the row above (<span class="kbd-inline">W</span>, <span class="kbd-inline">E</span>, <span class="kbd-inline">T</span>, <span class="kbd-inline">Y</span>, <span class="kbd-inline">U</span>) plays the black sharp keys.</p>
               </div>
 
               <div class="info-card">
-                <div class="card-icon">🎛️</div>
+                <div class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><polyline points="8 8 4 12 8 16"/><polyline points="16 8 20 12 16 16"/></svg>
+                </div>
                 <h3 class="card-title">7-Octave Navigation</h3>
-                <p>Explore the full piano range by clicking any of the <strong>Octave 1 to 7 pills</strong>, sliding the miniature piano seekbar navigator at the top, or tapping the <span class="kbd-inline">[</span> (down) and <span class="kbd-inline">]</span> (up) bracket keys on your keyboard.</p>
+                <p>Move across the full 7-octave span using the Octave 1 to 7 pills, the top miniature keyboard seekbar, or the <span class="kbd-inline">[</span> and <span class="kbd-inline">]</span> keys to shift down and up.</p>
               </div>
 
               <div class="info-card">
-                <div class="card-icon">🔊</div>
-                <h3 class="card-title">Master Volume & Fullscreen</h3>
-                <p>Fine-tune acoustics with the responsive master volume slider or toggle instant mute. For a distraction-free recital experience, click the <strong>Fullscreen</strong> button to expand the piano to your full screen.</p>
+                <div class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                </div>
+                <h3 class="card-title">Volume and Fullscreen</h3>
+                <p>Adjust output level with the header volume slider or mute toggle. Click <strong>Fullscreen</strong> to expand the keyboard across your entire screen while practicing.</p>
               </div>
             </div>
 
@@ -582,55 +595,55 @@
           <section class="content-block" id="features">
             <h2 class="section-h2">Online Piano Features</h2>
             <p class="section-desc">
-              Engineered by Evostackr with performance and authenticity as top priorities, My Piano avoids bloated gimmicks and provides a pure, responsive musical instrument.
+              Built by Evostackr around fast audio playback and straightforward controls, without unnecessary menus or clutter.
             </p>
 
             <div class="features-list">
               <div class="feature-item">
                 <div class="feature-bullet"></div>
                 <div>
-                  <h3 class="feature-name">88 Dedicated Acoustic Grand Piano Recordings</h3>
-                  <p class="feature-text">Unlike synthesizers that pitch-shift a single audio sample, My Piano contains 88 individual studio recordings in lightweight Ogg Vorbis format, preserving the authentic acoustic timbre and resonance of every string.</p>
+                  <h3 class="feature-name">Individual Acoustic Note Recordings</h3>
+                  <p class="feature-text">Instead of pitch-shifting one sample across the keyboard, every key loads its own Ogg Vorbis recording so bass and treble notes keep their natural tone.</p>
                 </div>
               </div>
 
               <div class="feature-item">
                 <div class="feature-bullet"></div>
                 <div>
-                  <h3 class="feature-name">7 Full Octaves & 84 Active Keys</h3>
-                  <p class="feature-text">Spanning from deep bass notes (A1) to sparkling trebles (G7), giving you the full dynamic keyboard range required for classical sonatas, jazz improvisations, and pop accompaniments.</p>
+                  <h3 class="feature-name">7 Octaves and 84 Playable Keys</h3>
+                  <p class="feature-text">Covers A1 through G#7 (49 white keys and 35 black keys), giving you enough range for two-handed practice, chord voicings, and melody work.</p>
                 </div>
               </div>
 
               <div class="feature-item">
                 <div class="feature-bullet"></div>
                 <div>
-                  <h3 class="feature-name">Zero-Latency Web Audio API Polyphony</h3>
-                  <p class="feature-text">Built on native browser Web Audio API buffers with master gain routing, ensuring instantaneous sound delivery, full multi-finger chord polyphony, and zero audio clipping.</p>
+                  <h3 class="feature-name">Low-Latency Web Audio Polyphony</h3>
+                  <p class="feature-text">Uses the browser Web Audio API with decoded AudioBuffers and a master GainNode, so overlapping notes and full chords ring out without cutting off.</p>
                 </div>
               </div>
 
               <div class="feature-item">
                 <div class="feature-bullet"></div>
                 <div>
-                  <h3 class="feature-name">Interactive Mini-Piano Seekbar Navigator</h3>
-                  <p class="feature-text">A synchronized mini-piano strip renders all 88 keys at a glance. Drag or click anywhere on the navigator to jump smoothly across the keyboard.</p>
+                  <h3 class="feature-name">Miniature Keyboard Seekbar</h3>
+                  <p class="feature-text">A live overview strip above the keys tracks your current scroll position. Click or drag the viewport thumb to jump to any octave.</p>
                 </div>
               </div>
 
               <div class="feature-item">
                 <div class="feature-bullet"></div>
                 <div>
-                  <h3 class="feature-name">Tactile Visual Contact Feedback (#80ffe5)</h3>
-                  <p class="feature-text">Keys respond immediately with a distinct cyan accent glow upon key contact, offering clear visual feedback whether you play via keyboard, touch, or mouse.</p>
+                  <h3 class="feature-name">Clear Key Contact Feedback</h3>
+                  <p class="feature-text">Pressed keys highlight in mint-cyan (#80ffe5) on both desktop and touchscreens, making it easy to verify chord shapes as you play.</p>
                 </div>
               </div>
 
               <div class="feature-item">
                 <div class="feature-bullet"></div>
                 <div>
-                  <h3 class="feature-name">100% Free, Private & Client-Side</h3>
-                  <p class="feature-text">No user accounts, subscriptions, analytics trackers, or invasive ads. All audio and logic run entirely in your local browser memory for complete privacy.</p>
+                  <h3 class="feature-name">Free With No Account Required</h3>
+                  <p class="feature-text">Audio decoding and playback run locally in browser memory. There are no sign-ups, subscriptions, or paywalls blocking any octave.</p>
                 </div>
               </div>
             </div>
@@ -640,36 +653,40 @@
           <section class="content-block" id="methodology">
             <h2 class="section-h2">Audio Engineering & Technical Specifications</h2>
             <p class="section-desc">
-              Engineered with studio-grade fidelity and privacy-first web standards. Full audio provenance and hardware performance metrics verified by Evostackr Audio Labs.
+              Verified architecture and browser compatibility metrics for My Piano, maintained by Evostackr.
             </p>
 
             <div class="specs-grid">
               <div class="spec-card">
                 <div class="spec-title">
-                  <span>🎹 Acoustic Sound Source</span>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                  <span>Acoustic Sound Source</span>
                 </div>
-                <p class="spec-value">88 dedicated acoustic concert grand piano notes sampled individually at 44.1 kHz, preserving the distinct natural harmonic decay of every wire and soundboard resonance without synthetic pitch-shifting.</p>
+                <p class="spec-value"><strong>Format:</strong> 44.1 kHz Ogg Vorbis samples mapped per key across 7 octaves (84 playable keys from A1 to G#7), decoded into local AudioBuffers.</p>
               </div>
 
               <div class="spec-card">
                 <div class="spec-title">
-                  <span>⚡ Audio Engine Latency</span>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                  <span>Audio Engine Latency</span>
                 </div>
-                <p class="spec-value">Sub-10ms hardware buffer latency powered by the HTML5 Web Audio API with hardware-accelerated polyphony and direct stereo AudioDestination master gain routing.</p>
+                <p class="spec-value"><strong>Playback:</strong> Typically 5–15 ms hardware buffer latency via the HTML5 Web Audio API with polyphonic AudioBufferSourceNode routing.</p>
               </div>
 
               <div class="spec-card">
                 <div class="spec-title">
-                  <span>🔒 Privacy & Architecture</span>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  <span>Privacy & Architecture</span>
                 </div>
-                <p class="spec-value">100% client-side zero-telemetry architecture. All keystrokes, touch gestures, and audio buffers remain strictly within your local browser memory with zero user profiling.</p>
+                <p class="spec-value"><strong>Processing:</strong> Client-side audio synthesis in local RAM. No microphone access is requested and keystrokes are never recorded.</p>
               </div>
 
               <div class="spec-card">
                 <div class="spec-title">
-                  <span>🌐 Tested Compatibility</span>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+                  <span>Tested Compatibility</span>
                 </div>
-                <p class="spec-value">Cross-platform validation across modern evergreen browsers: Google Chrome 120+, Apple Safari 17+, Mozilla Firefox 120+, and Microsoft Edge 120+ across desktop, iOS, and Android.</p>
+                <p class="spec-value"><strong>Browsers:</strong> Verified on Chrome 120+, Safari 17+, Firefox 120+, and Edge 120+ across desktop, iOS, and Android.</p>
               </div>
             </div>
           </section>
@@ -678,28 +695,28 @@
           <section class="content-block" id="piano-guide">
             <h2 class="section-h2">Piano Keyboard Guide</h2>
             <p class="section-desc">
-              Understand the layout and geometry of the piano keyboard to master melodies, chords, and scales faster.
+              A quick reference to key patterns and note positions on a standard 7-octave keyboard.
             </p>
 
             <div class="guide-grid">
               <div class="guide-box" id="white-keys">
-                <h3 class="guide-h3">Understanding White Keys (Natural Notes)</h3>
-                <p>The white keys represent the seven natural notes in Western music: <strong>A, B, C, D, E, F, and G</strong>. This seven-note sequence repeats continuously across the keyboard from left to right. Moving right raises the pitch, while moving left lowers it into the deep bass register.</p>
+                <h3 class="guide-h3">White Keys (Natural Notes)</h3>
+                <p>White keys follow the seven-letter cycle <strong>A, B, C, D, E, F, G</strong> from left to right. Moving right raises the pitch; moving left steps down into the bass register.</p>
               </div>
 
               <div class="guide-box" id="black-keys">
-                <h3 class="guide-h3">Understanding Black Keys (Sharps & Accidentals)</h3>
-                <p>Black keys are arranged in repeating patterns of two and three. They represent accidentals—sharps (♯) and flats (♭). In My Piano, these keys produce <strong>A#, C#, D#, F#, and G#</strong>, positioned symmetrically above their natural neighbors.</p>
+                <h3 class="guide-h3">Black Keys (Sharps &amp; Flats)</h3>
+                <p>Black keys alternate in groups of two and three. They represent accidentals—<strong>A#, C#, D#, F#, and G#</strong>—sitting between the natural notes.</p>
               </div>
 
               <div class="guide-box" id="beginner-tips">
                 <h3 class="guide-h3">Finding Middle C (C4)</h3>
-                <p>Middle C (labeled <strong>C4</strong> on our virtual keyboard) is the universal reference note for pianists. It sits directly to the left of the group of two black keys in the center of the instrument. My Piano opens focused on Middle C (Octave 4) by default.</p>
+                <p>Middle C (labeled <strong>C4</strong>) sits immediately to the left of the two-black-key group near the center of the keyboard. My Piano centers on Octave 4 when it loads.</p>
               </div>
 
               <div class="guide-box" id="octaves-info">
-                <h3 class="guide-h3">Octaves & Harmonic Intervals</h3>
-                <p>An octave is the interval between one musical pitch and another with double its frequency. On our 7-octave piano, moving from C1 up to C7 demonstrates how the fundamental acoustic frequency doubles every octave while preserving the same pitch class.</p>
+                <h3 class="guide-h3">Octaves &amp; Pitch</h3>
+                <p>Each octave spans twelve semitones before the note names repeat at double the frequency. Stepping from C1 up to C7 covers the core acoustic range of a concert piano.</p>
               </div>
             </div>
           </section>
@@ -708,56 +725,56 @@
           <section class="content-block" id="faq">
             <h2 class="section-h2">Frequently Asked Questions</h2>
             <p class="section-desc">
-              Clear, verified answers to the most common questions about playing piano online with My Piano.
+              Direct answers to common questions about controls, audio playback, and browser support.
             </p>
 
             <div class="faq-list">
               <div class="faq-item">
                 <h3 class="faq-question">How do I play piano online for free?</h3>
-                <p class="faq-answer">Visit My Piano at <a href="https://my-piano.evostackr.in/" class="text-link">https://my-piano.evostackr.in/</a> in any modern browser. You can immediately strike keys using your mouse, tap with your fingers on touchscreen devices, or type on your computer keyboard. There are no fees, subscriptions, or downloads required.</p>
+                <p class="faq-answer">Open <a href="https://my-piano.evostackr.in/" class="text-link">https://my-piano.evostackr.in/</a> in any modern browser and click, tap, or press keys on your computer keyboard. All 7 octaves are available with no account or payment.</p>
               </div>
 
               <div class="faq-item">
                 <h3 class="faq-question">Can I play the piano using my computer keyboard?</h3>
-                <p class="faq-answer">Yes. Computer keyboard controls are mapped to the home row keys (A through J for natural white notes, W through U for black accidentals) in the active octave. Toggle the key badges on the piano by clicking the "Keys" button in the control toolbar.</p>
+                <p class="faq-answer">Yes. The home row keys (A through J) play white natural notes and the row above (W through U) plays black sharps in the active octave. Click the "Keys" button in the piano toolbar to show or hide key labels.</p>
               </div>
 
               <div class="faq-item">
                 <h3 class="faq-question">Can I use this online piano on my phone or tablet?</h3>
-                <p class="faq-answer">Yes. My Piano is fully responsive and supports multi-touch gestures on iOS (Safari) and Android (Chrome). You can play multiple notes at once or slide your finger across keys for glissando. Rotating your device to landscape provides a wider, more comfortable layout.</p>
+                <p class="faq-answer">Yes. My Piano works on iOS Safari and Android Chrome with multi-touch support for chords and finger-drag glissando. Landscape orientation gives you more visible keys at once.</p>
               </div>
 
               <div class="faq-item">
                 <h3 class="faq-question">How do I change octaves or navigate the keyboard?</h3>
-                <p class="faq-answer">You can jump between octaves using three methods: clicking the Octave 1 through 7 pills in the toolbar, dragging the miniature piano seekbar navigator at the top, or using the [ (octave down) and ] (octave up) keyboard shortcuts.</p>
+                <p class="faq-answer">Use the Octave 1–7 pills in the toolbar, drag the miniature piano seekbar at the top, or press <span class="kbd-inline">[</span> and <span class="kbd-inline">]</span> on your keyboard to shift octaves.</p>
               </div>
 
               <div class="faq-item">
                 <h3 class="faq-question">Is any installation, plugin, or account required?</h3>
-                <p class="faq-answer">No installation is required. My Piano is a pure client-side web application running on modern web standards (HTML5 and Web Audio API). It operates without Flash, plugins, app downloads, or user registration.</p>
+                <p class="faq-answer">No. Everything runs in HTML5 and the Web Audio API inside your browser without plugins, downloads, or registration.</p>
               </div>
 
               <div class="faq-item">
                 <h3 class="faq-question">Why is there no sound when I first open the website?</h3>
-                <p class="faq-answer">All modern browsers (Chrome, Safari, Edge, Firefox) enforce autoplay security policies that mute audio until you interact with the page. Sound activates immediately as soon as you click or tap your first piano key.</p>
+                <p class="faq-answer">Browsers block audio playback until a user interacts with the page. Clicking or tapping any key initializes the Web Audio context and enables sound immediately.</p>
               </div>
 
               <div class="faq-item">
                 <h3 class="faq-question">Can I play multiple notes or chords at the same time?</h3>
-                <p class="faq-answer">Yes. My Piano features a polyphonic audio architecture that handles simultaneous notes smoothly, allowing you to play full triads, chords, melodies, and basslines simultaneously.</p>
+                <p class="faq-answer">Yes. The Web Audio engine is polyphonic, so you can press several keyboard keys or touch multiple keys on screen at once without cutting off earlier notes.</p>
               </div>
             </div>
           </section>
 
           <!-- About My Piano Section -->
           <section class="content-block" id="about">
-            <h2 class="section-h2">About My Piano & Evostackr</h2>
+            <h2 class="section-h2">About My Piano &amp; Evostackr</h2>
             <div class="about-card">
               <p>
-                <strong>My Piano</strong> is crafted and maintained with dedication by <strong>Evostackr</strong> to deliver a distraction-free, reliable musical instrument accessible to anyone with an internet connection. Originally crafted as a responsive native instrument, this web edition brings the same low-latency performance and authentic sound library directly to the modern open web.
+                <strong>My Piano</strong> is built and maintained by <strong>Evostackr</strong> as a fast, reliable browser instrument. Originally created for mobile, this web edition brings the same 7-octave layout and acoustic sample library directly to desktop and mobile browsers.
               </p>
               <p>
-                We believe learning and playing music should be simple, instantaneous, and accessible without advertising interruptions, bloated downloads, or complex account requirements. For inquiries, technical assistance, or partnership opportunities, reach out to our team at <a href="mailto:support@evostackr.in" class="text-link" style="font-weight: 600;">support@evostackr.in</a>.
+                Our goal is to keep practicing scales, chords, and melodies straightforward without forced sign-ups or heavy downloads. For bug reports, feedback, or support, email us at <a href="mailto:support@evostackr.in" class="text-link" style="font-weight: 500;">support@evostackr.in</a>.
               </p>
             </div>
           </section>
@@ -784,7 +801,7 @@
                 <span class="footer-brand-name">My Piano</span>
               </div>
               <p class="footer-desc">
-                An interactive, high-fidelity 88-key virtual piano crafted by <strong>Evostackr</strong>. Runs in your browser with authentic acoustic samples, 7 octaves, keyboard controls, and zero installation.
+                An interactive 7-octave virtual piano by <strong>Evostackr</strong>. Runs in your browser with acoustic grand piano samples, keyboard controls, and no installation.
               </p>
               <a href="#play" class="footer-cta-link">
                 <span>Open Piano Interface &uarr;</span>
@@ -814,7 +831,7 @@
                 <li><a href="#beginner-tips">Beginner Piano Guide</a></li>
                 <li><a href="#how-to-play">Keyboard Controls</a></li>
                 <li><a href="#faq">Frequently Asked Questions</a></li>
-                <li><button class="footer-link-btn" id="openSeoSuiteFooterBtn" style="color: var(--color-accent-cyan); font-weight: 700;">⚡ SEO & AI Suite (Shift+S)</button></li>
+                <li><button class="footer-link-btn" id="openSeoSuiteFooterBtn" style="color: var(--color-accent-cyan); font-weight: 500;">SEO &amp; AI Suite (Shift+S)</button></li>
               </ul>
             </div>
 
@@ -825,7 +842,7 @@
                 <li><a href="/privacy-policy.html" class="footer-link-btn">Privacy Policy</a></li>
                 <li><a href="/terms-of-use.html" class="footer-link-btn">Terms of Use</a></li>
                 <li><button class="footer-link-btn" id="openContactBtn">Contact Us</button></li>
-                <li><a href="mailto:support@evostackr.in" class="footer-link-btn" style="color: var(--color-accent-cyan); font-weight: 600;">support@evostackr.in</a></li>
+                <li><a href="mailto:support@evostackr.in" class="footer-link-btn" style="color: var(--color-accent-cyan); font-weight: 500;">support@evostackr.in</a></li>
                 <li><a href="#about">About Us</a></li>
               </ul>
             </div>
@@ -838,7 +855,7 @@
             </div>
             <div class="footer-badge">
               <span class="status-dot"></span>
-              <span>Web Audio Engine • 88 Notes • Browser Native</span>
+              <span>Web Audio Engine • 84 Keys • Browser Native</span>
             </div>
           </div>
         </div>
@@ -854,11 +871,11 @@
             <button class="close-btn" id="closeModalBtn" aria-label="Close modal">&times;</button>
           </div>
           <div class="modal-body">
-            <h4>🎹 Playing the Keys</h4>
-            <p>• <strong>Mouse / Touch:</strong> Click or tap keys to play notes. Drag across keys for fluid glissando. Multi-touch chord playing is supported on touchscreens.</p>
-            <p>• <strong>Mini Piano Seekbar:</strong> Click or drag the top mini piano strip to smoothly pan across the 7 full octaves.</p>
+            <h4>Playing the Keys</h4>
+            <p>• <strong>Mouse / Touch:</strong> Click or tap keys to play notes. Drag across keys for glissando, or use multi-touch to play chords.</p>
+            <p>• <strong>Mini Piano Seekbar:</strong> Click or drag the top mini piano strip to pan across all 7 octaves.</p>
 
-            <h4>💻 Computer Keyboard Controls (Octave 4)</h4>
+            <h4>Computer Keyboard Controls (Octave 4)</h4>
             <div class="keyboard-grid">
               <div><strong>White Keys:</strong></div>
               <div><span class="kbd">A</span> (C4) <span class="kbd">S</span> (D4) <span class="kbd">D</span> (E4) <span class="kbd">F</span> (F4) <span class="kbd">G</span> (G4) <span class="kbd">H</span> (A4) <span class="kbd">J</span> (B4)</div>
@@ -883,9 +900,9 @@
             <button class="close-btn" id="closeContactBtn" aria-label="Close modal">&times;</button>
           </div>
           <div class="modal-body">
-            <div style="background: #181818; border: 1px solid #333; border-radius: 8px; padding: 16px; margin-bottom: 16px; text-align: center;">
-              <div style="font-size: 11px; font-weight: 700; color: #a8a8a8; letter-spacing: 0.5px; margin-bottom: 6px; text-transform: uppercase;">Official Support by Evostackr</div>
-              <a href="mailto:support@evostackr.in" style="font-size: 18px; font-weight: 800; color: var(--color-accent-cyan); text-decoration: none; display: inline-flex; align-items: center; gap: 8px;">
+            <div style="background: #181818; border: 1px solid rgba(240, 240, 240, 0.08); border-radius: 8px; padding: 16px; margin-bottom: 16px; text-align: center;">
+              <div style="font-size: 12px; font-weight: 500; color: #a1a1a6; margin-bottom: 6px;">Official Support by Evostackr</div>
+              <a href="mailto:support@evostackr.in" style="font-size: 18px; font-weight: 600; color: var(--color-accent-cyan); text-decoration: none; display: inline-flex; align-items: center; gap: 8px;">
                 <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
                 support@evostackr.in
               </a>

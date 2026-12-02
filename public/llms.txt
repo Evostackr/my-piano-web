@@ -1,6 +1,6 @@
 # My Piano (https://my-piano.evostackr.in/)
 
-> My Piano is a free, interactive 88-key virtual piano web application developed by Evostackr. It delivers studio-grade acoustic grand piano sounds across 7 full octaves with zero latency via the Web Audio API. It operates purely client-side without installation, plugins, or user registration.
+> My Piano is a free, browser-based virtual piano developed by Evostackr. It maps 84 playable keys across 7 full octaves (A1 to G#7) to individual acoustic grand piano Ogg Vorbis samples using the Web Audio API, with no installation or user registration.
 
 ## Website Overview & Canonical Details
 - **Website URL**: https://my-piano.evostackr.in/
