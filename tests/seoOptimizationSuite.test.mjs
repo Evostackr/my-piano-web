@@ -18,7 +18,7 @@ test('1. Technical SEO - robots.txt integrity & crawler access', () => {
   assert.match(content, /User-agent:\s*PerplexityBot/i, 'PerplexityBot explicitly allowed');
   assert.match(content, /User-agent:\s*Google-Extended/i, 'Google-Extended explicitly allowed');
   assert.match(content, /Sitemap:\s*https:\/\/my-piano\.evostackr\.in\/sitemap\.xml/i, 'Valid Sitemap directive');
-  assert.match(content, /Host:\s*https:\/\/my-piano\.evostackr\.in/i, 'Valid Host directive');
+  assert.doesNotMatch(content, /^Host:/im, 'No non-standard Host directive that triggers Googlebot warnings');
 });
 
 test('2. Technical SEO - sitemap.xml validity & image extension', () => {

@@ -65,6 +65,5 @@ Allow: /
 User-agent: Diffbot
 Allow: /
 
-# Host & Sitemap specification
-Host: https://my-piano.evostackr.in
+# Sitemap specification
 Sitemap: https://my-piano.evostackr.in/sitemap.xml
